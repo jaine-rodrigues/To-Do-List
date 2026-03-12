@@ -13,7 +13,7 @@ h1{
 
 }
 
-.input{
+.inputlist{
     height: 40px;
     border: 2px solid #84009b;
     background-color: #333;
@@ -37,7 +37,7 @@ h1{
     background-color: #dfa5e9;
 }
 
-ul{
+#list{
     list-style-type: none;
     padding: 0;
     font-weight: bold;
